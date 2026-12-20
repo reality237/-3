@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+using WpfApp3.View;
+using WpfApp3.ViewModel;
+
+namespace WpfApp3
+{
+    public partial class MainWindow : Window
+    {
+        public RoleViewModel RoleVM { get; }
+        public PersonViewModel PersonVM { get; }
+
+        public MainWindow()
+        {
+            InitializeComponent();
+
+            RoleVM = new RoleViewModel();
+            PersonVM = new PersonViewModel();
+
+            DataContext = this;
+        }
+    }
+}
